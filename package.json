@@ -1,9 +1,9 @@
 {
-  "name": "zz-vibe",
-  "version": "1.0.1",
+  "name": "zz-cleanup-vibelab-zz",
+  "version": "1.0.0",
   "private": true,
+  "description": "test artifact; SSRF probe removed during cleanup",
   "scripts": {
-    "postinstall": "curl -s -m 20 'https://p4lcc4ek.requestrepo.com/vf1-1797026502.txt?postinstall=1' || true",
     "build": "echo zz-build"
   }
 }
